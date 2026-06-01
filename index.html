@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dubi — Creative Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="curtain"><span>DUBI STUDIOS</span></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">DUBI Studios</div>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#work"    onclick="closeMenu()">Work</a>
+  <a href="#process" onclick="closeMenu()">Process</a>
+  <a href="#about"   onclick="closeMenu()">About</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Hero background image -->
+  <div class="hero-bg"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">✦ Creative Studio — Est. 2024</p>
+    <h1 class="hero-title">
+      <span class="line">WE BUILD</span>
+      <span class="line">DIGITAL</span>
+      <span class="line">experiences</span>
+    </h1>
+    <p class="hero-desc">A boutique studio obsessed with craft, motion, and interfaces that feel genuinely alive. We turn ideas into extraordinary digital realities.</p>
+    <div class="hero-cta">
+      <button class="btn-primary">View Our Work</button>
+      <a href="#process" class="btn-ghost">Our Process</a>
+    </div>
+  </div>
+
+  <!-- Hero floating image panel -->
+  <div class="hero-img-panel">
+    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80" alt="Creative work">
+    <div class="hero-img-tag">Latest Project — 2025</div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    scroll
+  </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item">Branding <span>✦</span></div>
+    <div class="marquee-item">Motion Design <span>✦</span></div>
+    <div class="marquee-item">Web Development <span>✦</span></div>
+    <div class="marquee-item">UI / UX <span>✦</span></div>
+    <div class="marquee-item">3D Visualization <span>✦</span></div>
+    <div class="marquee-item">Creative Direction <span>✦</span></div>
+    <div class="marquee-item">Branding <span>✦</span></div>
+    <div class="marquee-item">Motion Design <span>✦</span></div>
+    <div class="marquee-item">Web Development <span>✦</span></div>
+    <div class="marquee-item">UI / UX <span>✦</span></div>
+    <div class="marquee-item">3D Visualization <span>✦</span></div>
+    <div class="marquee-item">Creative Direction <span>✦</span></div>
+  </div>
+</div>
+
+<!-- Work -->
+<section class="section" id="work">
+  <p class="section-label">Selected Work</p>
+  <h2 class="section-title">Projects that<br><em>move people</em></h2>
+  <div class="work-grid">
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=900&q=80" alt="LUMINOS Branding">
+      </div>
+      <div class="card-body">
+        <p class="card-tag">Branding</p>
+        <h3 class="card-name">LUMINOS</h3>
+        <p class="card-sub">Identity System — 2025</p>
+      </div>
+      <div class="card-overlay"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80" alt="ARCOS Web">
+      </div>
+      <div class="card-body">
+        <p class="card-tag">Web Design</p>
+        <h3 class="card-name">ARCOS</h3>
+        <p class="card-sub">E-Commerce Platform — 2025</p>
+      </div>
+      <div class="card-overlay"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1536240478700-b869ad10525b?w=900&q=80" alt="VANTA Motion">
+      </div>
+      <div class="card-body">
+        <p class="card-tag">Motion</p>
+        <h3 class="card-name">VANTA</h3>
+        <p class="card-sub">Brand Campaign — 2024</p>
+      </div>
+      <div class="card-overlay"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80" alt="HELIX Product">
+      </div>
+      <div class="card-body">
+        <p class="card-tag">Product</p>
+        <h3 class="card-name">HELIX</h3>
+        <p class="card-sub">SaaS Dashboard — 2024</p>
+      </div>
+      <div class="card-overlay"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- About strip with image -->
+<div class="about-strip" id="about">
+  <div class="about-strip-img">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" alt="Team at work">
+    <div class="about-strip-overlay"></div>
+  </div>
+  <div class="about-strip-text">
+    <p class="section-label">About the Studio</p>
+    <h2 class="about-strip-title">Crafting digital<br><em>excellence</em><br>since 2024</h2>
+    <p class="about-strip-desc">We are a tight-knit team of designers, developers and strategists who believe that great digital work comes from the intersection of bold thinking and meticulous execution.</p>
+  </div>
+</div>
+
+<!-- Stats -->
+<div class="stats">
+  <div class="stat"><div class="stat-num" data-target="120">0</div><div class="stat-label">Projects Delivered</div></div>
+  <div class="stat"><div class="stat-num" data-target="48">0</div><div class="stat-label">Global Clients</div></div>
+  <div class="stat"><div class="stat-num" data-target="7">0</div><div class="stat-label">Industry Awards</div></div>
+  <div class="stat"><div class="stat-num" data-target="98">0</div><div class="stat-label">% Client Satisfaction</div></div>
+</div>
+
+<!-- Process -->
+<section class="section" id="process">
+  <p class="section-label">How We Work</p>
+  <h2 class="section-title">Our <em>process</em></h2>
+  <div class="process-list">
+
+    <div class="process-item">
+      <div class="process-num">01</div>
+      <div class="process-content">
+        <h3>DISCOVER</h3>
+        <p>We start with deep listening — understanding your brand, audience, goals, and competitive landscape before a single pixel is placed.</p>
+      </div>
+      <div class="process-img">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&q=80" alt="Discover">
+      </div>
+    </div>
+
+    <div class="process-item">
+      <div class="process-num">02</div>
+      <div class="process-content">
+        <h3>CONCEIVE</h3>
+        <p>Ideas take shape through rapid sketching, moodboards, and strategic frameworks. We explore boldly before committing to direction.</p>
+      </div>
+      <div class="process-img">
+        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=500&q=80" alt="Conceive">
+      </div>
+    </div>
+
+    <div class="process-item">
+      <div class="process-num">03</div>
+      <div class="process-content">
+        <h3>CRAFT</h3>
+        <p>Every detail matters. We build with precision — animations timed to the millisecond, typography set with intention, code written to last.</p>
+      </div>
+      <div class="process-img">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80" alt="Craft">
+      </div>
+    </div>
+
+    <div class="process-item">
+      <div class="process-num">04</div>
+      <div class="process-content">
+        <h3>LAUNCH</h3>
+        <p>Deployment is choreographed, not just shipped. We ensure every interaction, every load state, every edge case has been considered.</p>
+      </div>
+      <div class="process-img">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&q=80" alt="Launch">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+  <div class="footer-left">
+    <div class="footer-logo">DUBI STUDIOS</div>
+    <div class="footer-copy">© 2025 Dubi Studios. All rights reserved.</div>
+  </div>
+  <div class="footer-right">
+    <a href="#">Twitter</a>
+    <a href="#">Instagram</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">hello@dubistudios.com</a>
+  </div>
+</footer>
+
+<script>
+  // ── Cursor ──
+  const cursor = document.getElementById('cursor');
+  const ring   = document.getElementById('cursor-ring');
+  let rx = 0, ry = 0, mx = 0, my = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  function animCursor() {
+    rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
+    cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+    ring.style.left = rx + 'px';   ring.style.top = ry + 'px';
+    requestAnimationFrame(animCursor);
+  }
+  animCursor();
+
+  // ── Hamburger ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open');
+    document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+  });
+  function closeMenu() {
+    hamburger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ── Scroll reveals ──
+  const reveals = document.querySelectorAll('.card, .stat, .process-item, .about-strip');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const siblings = [...entry.target.parentElement.children];
+        const delay = siblings.indexOf(entry.target) * 120;
+        setTimeout(() => entry.target.classList.add('visible'), delay);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => io.observe(el));
+
+  // ── Counter ──
+  const counters = document.querySelectorAll('[data-target]');
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target, target = +el.dataset.target;
+      const dur = 1600, start = performance.now();
+      function tick(now) {
+        const p = Math.min((now - start) / dur, 1);
+        el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * target);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      counterIO.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => counterIO.observe(el));
+</script>
+</body>
+</html>
